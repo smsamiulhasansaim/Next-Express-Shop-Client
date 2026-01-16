@@ -17,7 +17,7 @@ import {
 
 async function getItem(id) {
   try {
-    const res = await fetch(`http://localhost:4000/api/items/${id}`, { cache: 'no-store' });
+    const res = await fetch(`https://next-express-shop-server.vercel.app/api/items/${id}`, { cache: 'no-store' });
     if (!res.ok) return null;
     return res.json();
   } catch (e) {

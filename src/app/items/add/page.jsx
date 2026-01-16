@@ -65,7 +65,7 @@ export default function AddItem() {
     }
 
     try {
-      const res = await fetch("http://localhost:4000/api/items", {
+      const res = await fetch("https://next-express-shop-server.vercel.app/api/items", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
